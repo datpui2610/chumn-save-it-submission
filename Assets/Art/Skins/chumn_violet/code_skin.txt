@@ -1,0 +1,2 @@
+Skin vẽ bằng code (Robot) — Tools > Chumn Skin > Generate Code Skins.
+Muốn thay bằng ảnh ChatGPT: lưu ảnh vào thư mục này (WORKING/skin-art-prompts_v02.md) rồi chạy Tools > Chumn Skin > Setup Skin Art.

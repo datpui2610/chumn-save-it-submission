@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3f939d6514170334e9308842261efe1b, type: 3}
+  m_Name: Chapter3_Landing
+  m_EditorClassIdentifier: Chumn.Gameplay::ChapterData
+  settings:
+    chapterNumber: 3
+    title: LANDING
+    storyLine: Touchdown on a new planet. Hold out until everyone is off the ship!
+    firstWave: 21
+    lastWave: 30
+    startCoins: 0
+    starReward: 200
+    schemaVersion: 4
+    cameraSize: 23
+    background: {fileID: 21300000, guid: efac9ca84eaeb9742b9bafdb8240f3cd, type: 3}
+    backgroundTint: {r: 0.7, g: 0.7, b: 0.7, a: 1}
+    meteorTint: {r: 0.75, g: 0.55, b: 0.5, a: 1}
+    bossTint: {r: 0.85, g: 0.4, b: 0.3, a: 1}
+    fireTrail: 1
+    windEnabled: 0
+    windStartAngle: 0
+    windEndAngle: 0
+    volcanoEnabled: 1
+    eruptionsAtStart: 1
+    eruptionsAtEnd: 3
+    stonesPerEruption: 4
+    victoryTitle: THEY MADE IT!
+    victorySubtitle: The evacuation ship is safe

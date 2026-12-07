@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fc7cc4e0ef5cd914ab39932979fef8fd, type: 3}
+  m_Name: chumn_ember
+  m_EditorClassIdentifier: Chumn.Gameplay::SkinData
+  settings:
+    skinId: chumn_ember
+    displayName: NINJA
+    target: 0
+    price: 100
+    isDefault: 0
+    hueShift: 0.05
+    saturation: 1.1
+    brightness: 1
+    previewSprite: {fileID: 21300000, guid: 0cdc704ca7f801640adee463de357fc6, type: 3}
+    chumnController: {fileID: 22100000, guid: 1609bb809a78e32459c2e1c7e5a539a9, type: 2}
+    shipSprite: {fileID: 0}

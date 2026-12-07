@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3f939d6514170334e9308842261efe1b, type: 3}
+  m_Name: Chapter1_Belt
+  m_EditorClassIdentifier: Chumn.Gameplay::ChapterData
+  settings:
+    chapterNumber: 1
+    title: ASTEROID BELT
+    storyLine: 
+    firstWave: 1
+    lastWave: 10
+    startCoins: 0
+    starReward: 100
+    schemaVersion: 4
+    cameraSize: 18.8
+    background: {fileID: -7790544929387226549, guid: 786b46eb34f9c4f4b84a2032e1943362, type: 3}
+    backgroundTint: {r: 0.58, g: 0.6, b: 0.7, a: 1}
+    meteorTint: {r: 1, g: 1, b: 1, a: 1}
+    bossTint: {r: 1, g: 1, b: 1, a: 1}
+    fireTrail: 0
+    windEnabled: 0
+    windStartAngle: 0
+    windEndAngle: 0
+    volcanoEnabled: 0
+    eruptionsAtStart: 1
+    eruptionsAtEnd: 3
+    stonesPerEruption: 4
+    victoryTitle: 
+    victorySubtitle: 

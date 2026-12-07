@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fc7cc4e0ef5cd914ab39932979fef8fd, type: 3}
+  m_Name: ship_ember
+  m_EditorClassIdentifier: Chumn.Gameplay::SkinData
+  settings:
+    skinId: ship_ember
+    displayName: MILITARY
+    target: 1
+    price: 100
+    isDefault: 0
+    hueShift: 0.45
+    saturation: 1.1
+    brightness: 1
+    previewSprite: {fileID: 21300000, guid: 472fb08598a4ab5469afbdccae321a95, type: 3}
+    chumnController: {fileID: 0}
+    shipSprite: {fileID: 21300000, guid: 472fb08598a4ab5469afbdccae321a95, type: 3}

@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3f939d6514170334e9308842261efe1b, type: 3}
+  m_Name: Chapter2_Atmosphere
+  m_EditorClassIdentifier: Chumn.Gameplay::ChapterData
+  settings:
+    chapterNumber: 2
+    title: ATMOSPHERE
+    storyLine: The ship dives into a new planet's atmosphere. Hold on!
+    firstWave: 11
+    lastWave: 20
+    startCoins: 0
+    starReward: 150
+    schemaVersion: 4
+    cameraSize: 21
+    background: {fileID: 21300000, guid: 73f2a3451f8f9404ca563d7239b6828e, type: 3}
+    backgroundTint: {r: 0.7, g: 0.7, b: 0.7, a: 1}
+    meteorTint: {r: 1, g: 0.72, b: 0.5, a: 1}
+    bossTint: {r: 1, g: 0.55, b: 0.4, a: 1}
+    fireTrail: 1
+    windEnabled: 1
+    windStartAngle: 10
+    windEndAngle: 25
+    volcanoEnabled: 0
+    eruptionsAtStart: 1
+    eruptionsAtEnd: 3
+    stonesPerEruption: 4
+    victoryTitle: THEY MADE IT!
+    victorySubtitle: The evacuation ship is safe

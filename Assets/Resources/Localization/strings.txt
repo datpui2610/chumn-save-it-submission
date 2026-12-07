@@ -1,0 +1,204 @@
+key	en	vi
+# Bảng dịch Chumn! Save It — mỗi dòng: mã<TAB>English<TAB>Tiếng Việt. Sửa chữ ở đây, không cần sửa code. Nguồn duyệt: WORKING/bang-dich_v02.md (2026-11-20)
+menu.newgame	NEW GAME	CHƠI MỚI
+menu.loadgame	LOAD GAME	CHƠI TIẾP
+menu.shop	SHOP	CỬA HÀNG
+menu.howtoplay	HOW TO PLAY	HƯỚNG DẪN
+menu.settings	SETTINGS	CÀI ĐẶT
+menu.quit	QUIT	THOÁT
+menu.bestwave	BEST WAVE • {0}	ĐỢT CAO NHẤT • {0}
+common.back	BACK	QUAY LẠI
+chapters.title	SELECT CHAPTER	CHỌN CHƯƠNG
+chapter.number	CHAPTER {0}	CHƯƠNG {0}
+chapter.1.title	ASTEROID BELT	VÀNH ĐAI THIÊN THẠCH
+chapter.2.title	ATMOSPHERE	BẦU KHÍ QUYỂN
+chapter.3.title	LANDING	HẠ CÁNH
+chapter.2.story	The ship dives into a new planet's atmosphere. Hold on!	Con tàu lao vào bầu khí quyển của hành tinh mới. Bám chắc nhé!
+chapter.3.story	Touchdown on a new planet. Hold out until everyone is off the ship!	Tàu đáp xuống hành tinh mới. Trụ vững tới khi mọi người rời tàu!
+chapters.status.play	PLAY	CHƠI
+chapters.status.done	COMPLETED	ĐÃ XONG
+chapters.badge.done	DONE	XONG
+chapters.status.locked	LOCKED	KHÓA
+chapters.status.unlock	COMPLETE CHAPTER {0}\nTO UNLOCK	XONG CHƯƠNG {0}\nĐỂ MỞ KHÓA
+chapters.endless	ENDLESS • WAVE {0}	VÔ TẬN • ĐỢT {0}
+common.star_balance	STAR: {0}	STAR: {0}
+skins.title	SHOP	CỬA HÀNG
+skins.tab.chumn	CHUMN	CHUMN
+skins.tab.ship	SHIP	TÀU
+skins.equip	EQUIP	CHỌN
+skins.equipped	EQUIPPED	ĐANG DÙNG
+skins.buy	BUY	MUA
+skins.need	NEED {0}	THIẾU {0}
+skin.chumn_default.name	CLASSIC	CỔ ĐIỂN
+skin.chumn_ember.name	NINJA	NINJA
+skin.chumn_mint.name	KNIGHT	HIỆP SĨ
+skin.chumn_violet.name	ROBOT	ROBOT
+skin.ship_default.name	CLASSIC	CỔ ĐIỂN
+skin.ship_ember.name	MILITARY	QUÂN ĐỘI
+skin.ship_ocean.name	FUTURE	TƯƠNG LAI
+skin.ship_gold.name	ROYAL	HOÀNG GIA
+skin.chumn_default.perk	Looks only	Chỉ đổi ngoại hình
+skin.chumn_ember.perk	Run 10% faster	Chạy nhanh hơn 10%
+skin.chumn_mint.perk	Slash damage +1	Chém +1 sát thương
+skin.chumn_violet.perk	Start with a level 1 gun	Vào trận đã có súng cấp 1
+skin.ship_default.perk	Looks only	Chỉ đổi ngoại hình
+skin.ship_ember.perk	Ship max HP +10	Máu tàu tối đa +10
+skin.ship_ocean.perk	Every 5 waves: spin for a free skill	Mỗi 5 đợt: quay thưởng 1 kỹ năng miễn phí
+skin.ship_gold.perk	+20 coins after each wave	+20 xu sau mỗi đợt
+perk.free_upgrade	+1 {0}	+1 {0}
+freespin.title	FREE SPIN	QUAY THƯỞNG
+freespin.won	+1 {0}	+1 {0}
+freespin.rare	RARE!	HIẾM!
+settings.title	SETTINGS	CÀI ĐẶT
+settings.audio	AUDIO	ÂM THANH
+settings.master	Master Volume	Âm lượng tổng
+settings.sfx	SFX Volume	Hiệu ứng
+settings.bgm	BGM Volume	Nhạc nền
+settings.display	DISPLAY	HIỂN THỊ
+settings.fullscreen	Fullscreen	Toàn màn hình
+settings.resolution	Resolution	Độ phân giải
+settings.gameplay	GAMEPLAY	LỐI CHƠI
+settings.shake	Camera Shake	Rung màn hình
+settings.on	ON	BẬT
+settings.off	OFF	TẮT
+settings.language	LANGUAGE	NGÔN NGỮ
+settings.lang.vi	TIẾNG VIỆT	TIẾNG VIỆT
+settings.lang.en	ENGLISH	ENGLISH
+htp.title	HOW TO PLAY	HƯỚNG DẪN CHƠI
+htp.move	Move left / right	Chạy trái / phải
+htp.jump	Jump, press twice to jump higher	Nhảy, bấm 2 lần để nhảy cao hơn
+htp.slash	Slash the nearest meteor	Chém thiên thạch gần nhất
+htp.shoot	Hold to shoot (buy the Gun first)	Giữ để bắn (mua Súng trước)
+htp.skills	Shield, Bomb, Slow (buy first)	Khiên, Bom, Làm chậm (mua trước)
+htp.pause	Pause	Tạm dừng
+htp.leftclick	LEFT CLICK	CHUỘT TRÁI
+htp.rightclick	RIGHT CLICK	CHUỘT PHẢI
+htp.goal	Keep meteors off the ship.\nDestroy them for coins, then shop between waves.	Đừng để thiên thạch rơi trúng tàu.\nPhá chúng để lấy xu, mua đồ giữa các đợt.
+hud.wave	WAVE {0}	ĐỢT {0}
+wave.title	WAVE {0}	ĐỢT {0}
+wave.ready	GET READY	SẴN SÀNG
+wave.boss	BOSS INCOMING	BOSS ĐANG TỚI
+wave.boss_with	BOSS INCOMING - {0}	BOSS ĐANG TỚI - {0}
+wave.wind_right	WIND >>	HƯỚNG >>
+wave.wind_left	<< WIND	<< HƯỚNG
+hud.locked	LOCKED	KHÓA
+hud.boss	BOSS	BOSS
+hud.combo	COMBO {0}  ×{1}	COMBO {0}  ×{1}
+hud.doubler	×2 COINS {0}s	×2 XU {0}s
+hud.reload	RELOAD {0}s	NẠP {0}s
+hud.endless	ENDLESS	VÔ TẬN
+float.reload	RELOADING	NẠP ĐẠN
+float.heal	+{0} HP	+{0} MÁU
+float.doublecoin	×2 COIN!	×2 XU!
+shop.title	SHOP	CỬA HÀNG
+shop.tab.upgrades	UPGRADES	NÂNG CẤP
+shop.tab.abilities	ABILITIES	KỸ NĂNG
+shop.tab.bonus	BONUS	THƯỞNG
+shop.continue	CONTINUE	TIẾP TỤC
+shop.max	MAX	TỐI ĐA
+shop.owned	OWNED	ĐÃ CÓ
+shop.fullhp	FULL HP	ĐẦY MÁU
+shop.hp	HP {0}/{1}	MÁU {0}/{1}
+shop.buy	BUY	MUA
+shop.upgrade	UPGRADE	NÂNG CẤP
+shop.level	LV {0}/{1}	CẤP {0}/{1}
+shop.locked	LOCKED	KHÓA
+shop.upgrade.attackdamage.name	ATTACK DAMAGE	SÁT THƯƠNG
+shop.upgrade.attackdamage.desc	Your slash hits harder	Chém mạnh hơn
+shop.upgrade.attackspeed.name	ATTACK SPEED	TỐC ĐỘ CHÉM
+shop.upgrade.attackspeed.desc	Slash more often	Chém nhanh hơn
+shop.upgrade.movespeed.name	MOVE SPEED	TỐC ĐỘ CHẠY
+shop.upgrade.movespeed.desc	Run faster	Chạy nhanh hơn
+shop.upgrade.planetrepair.name	PLANET REPAIR	SỬA TÀU
+shop.upgrade.planetrepair.desc	Restore the ship's HP	Hồi máu cho tàu
+shop.upgrade.gun.name	GUN	SÚNG
+shop.upgrade.gun.desc	Hold right mouse: auto-aim	Giữ chuột phải: tự nhắm bắn
+shop.item.autorepair.name	AUTO REPAIR	TỰ SỬA TÀU
+shop.item.autorepair.desc	Repairs ship each wave	Tự hồi máu tàu mỗi đợt
+shop.item.coinbonus.name	COIN BONUS	THÊM XU
+shop.item.coinbonus.desc	More coins from meteors	Phá thiên thạch được nhiều xu hơn
+shop.item.shield.name	SHIELD (Q)	KHIÊN (Q)
+shop.item.shield.desc	Press Q to shield the ship	Bấm Q để che chắn tàu
+shop.item.bomb.name	BOMB (E)	BOM (E)
+shop.item.bomb.desc	Press E to clear meteors	Bấm E để phá hết thiên thạch
+shop.item.slowtime.name	SLOW TIME (R)	LÀM CHẬM (R)
+shop.item.slowtime.desc	Press R to slow meteors	Bấm R để làm chậm thiên thạch
+shop.item.drone.name	DRONE	DRONE
+shop.item.drone.desc	Shoots meteors by itself	Tự bắn thiên thạch
+shop.item.missile.name	MISSILE	TÊN LỬA
+shop.item.missile.desc	Launches homing missiles	Phóng tên lửa tự đuổi mục tiêu
+shop.item.combo.name	COMBO	COMBO
+shop.item.combo.desc	Chain kills for more coins	Phá liên tiếp để nhân xu
+shop.item.lucky.name	LUCKY	MAY MẮN
+shop.item.lucky.desc	Meteors may drop items	Thiên thạch có thể rơi đồ
+shop.effect.attackdamage	+{0} slash damage	+{0} sát thương chém
+shop.effect.attackspeed	+{0}% slash speed	+{0}% tốc độ chém
+shop.effect.movespeed	+{0}% move speed	+{0}% tốc độ chạy
+shop.effect.planetrepair	+{0} ship HP	+{0} máu tàu
+shop.effect.gun1	Hold right mouse, 30 rounds	Giữ chuột phải, băng 30 viên
+shop.effect.gun2	Rifle: 2 damage	Súng trường: 2 sát thương
+shop.effect.gun3	Rapid fire: 3.5 shots/s	Bắn nhanh: 3,5 phát/giây
+shop.effect.gun4	Machine gun: 3 dmg, 7/s	Súng máy: 3 sát thương, 7/s
+shop.effect.autorepair	+{0} ship HP per wave	+{0} máu tàu mỗi đợt
+shop.effect.coinbonus	+{0}% coins from meteors	+{0}% xu khi phá thiên thạch
+shop.effect.shield	Shield {0}s, cooldown {1}s	Khiên {0} giây, hồi {1} giây
+shop.effect.bomb	Clear meteors, cooldown {0}s	Phá hết thiên thạch, hồi {0} giây
+shop.effect.slowtime	Meteors 50% slower for {0}s	Làm chậm 50% trong {0} giây
+shop.effect.drone	Shoots every {0}s	Tự bắn mỗi {0} giây
+shop.effect.missile	1 missile every {0}s, 3 dmg	1 tên lửa mỗi {0} giây, 3 sát thương
+shop.effect.combo	Combo: coins up to ×{0}	Phá liên tiếp: xu tối đa ×{0}
+shop.effect.lucky	{0}% of meteors drop items	{0}% thiên thạch rơi đồ
+pause.title	PAUSED	TẠM DỪNG
+pause.wave	WAVE {0} •	ĐỢT {0} •
+pause.resume	RESUME	TIẾP TỤC
+common.mainmenu	MAIN MENU	MENU CHÍNH
+gameover.title	GAME OVER	THUA CUỘC
+stats.wave	WAVE	ĐỢT
+stats.best	BEST {0}	CAO NHẤT {0}
+stats.newrecord	NEW RECORD!	KỶ LỤC MỚI!
+gameover.restart	RESTART	CHƠI LẠI
+revive.ad	WATCH AD: REVIVE	XEM QC: HỒI SINH
+revive.ad_wait	WATCHING AD... {0}	ĐANG XEM QC... {0}
+revive.ad_used	AD ALREADY USED	ĐÃ XEM QC
+revive.star	REVIVE: {0} STAR	HỒI SINH: {0} STAR
+revive.star_short	NEED {0} MORE STAR	THIẾU {0} STAR
+revive.star_used	NO REVIVES LEFT	HẾT LƯỢT HỒI SINH
+victory.title	THEY MADE IT!	HỌ ĐÃ AN TOÀN!
+victory.subtitle	The evacuation ship is safe	Con tàu sơ tán đã an toàn
+victory.keepplaying	KEEP PLAYING	CHƠI TIẾP
+complete.title	CHAPTER {0} COMPLETE	HOÀN THÀNH CHƯƠNG {0}
+complete.reward	+{0} STAR	+{0} STAR
+complete.next	NEXT CHAPTER	CHƯƠNG TIẾP
+intro.title	Asteroid Belt	Vành Đai Thiên Thạch
+intro.beat1	Earth is no longer safe. Humanity has to leave its home.	Trái Đất không còn an toàn. Con người buộc phải rời bỏ quê hương.
+intro.beat2	The last evacuation ship takes off, carrying the survivors.	Chuyến tàu sơ tán cuối cùng cất cánh, mang theo những người còn sống sót.
+intro.beat3	Ahead lies the asteroid belt… and the rocks are heading straight for the ship.	Phía trước là vành đai thiên thạch… và chúng đang lao thẳng về phía con tàu.
+intro.beat4	"Not a single rock touches this ship!"	"Không một hòn đá nào được chạm vào con tàu này!"
+intro.beat5	"What…?! That one's huge!"	"Cái gì…?! Viên này to quá!"
+intro.prev	Back	Trước
+intro.next	Next	Tiếp
+intro.start	START	BẮT ĐẦU
+intro.hint	Esc: skip	Esc: bỏ qua
+# Ô lưu + nhập mã
+slots.title.new	NEW GAME: PICK A SLOT	CHƠI MỚI: CHỌN Ô LƯU
+slots.title.load	LOAD GAME: PICK A SLOT	CHƠI TIẾP: CHỌN Ô LƯU
+slots.number	SAVE {0}	Ô LƯU {0}
+slots.empty	EMPTY	TRỐNG
+slots.info	Chapter {0}\nBest wave: {1}	Chương {0}\nĐợt cao nhất: {1}
+slots.current	LAST USED	ĐANG DÙNG
+slots.confirm	Save {0} already has data.\nErase it and start over?	Ô lưu {0} đang có dữ liệu.\nXóa và chơi lại từ đầu?
+slots.erase	ERASE & START	XÓA & CHƠI MỚI
+slots.delete	DELETE	XÓA
+slots.confirm.delete	Delete all data in save {0}?\nThis cannot be undone.	Xóa hết dữ liệu ô lưu {0}?\nXóa rồi không lấy lại được.
+slots.cancel	CANCEL	HỦY
+code.open	CODE	NHẬP MÃ
+code.title	ENTER CODE	NHẬP MÃ
+code.slot	Applies to save {0}	Áp dụng cho ô lưu {0}
+code.placeholder	Type your code here	Gõ mã vào đây
+code.submit	CONFIRM	XÁC NHẬN
+code.wrong	Wrong code	Mã không đúng
+code.used	Code already used in this save	Mã này đã dùng ở ô lưu này
+code.ok.stars	+{0} STAR	+{0} STAR
+code.ok.chapters	All chapters unlocked	Đã mở cả 3 chương
+code.ok.skins	All skins unlocked	Đã mở hết skin
+code.ok.coins	+{0} coins when you enter the next chapter	+{0} xu khi vào chương kế tiếp

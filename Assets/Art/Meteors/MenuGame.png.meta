@@ -1,0 +1,741 @@
+fileFormatVersion: 2
+guid: ca20b226f898fee4996192b75cfb2f6d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6750293903715726270
+    second: MenuGame_0
+  - first:
+      213: -3310194127445350759
+    second: MenuGame_1
+  - first:
+      213: -3869289338264448438
+    second: MenuGame_2
+  - first:
+      213: -2228213051600589132
+    second: MenuGame_3
+  - first:
+      213: -5473720888297122828
+    second: MenuGame_4
+  - first:
+      213: 4902170515878522308
+    second: MenuGame_5
+  - first:
+      213: 6769538323006927800
+    second: MenuGame_6
+  - first:
+      213: 3169643150136348465
+    second: MenuGame_7
+  - first:
+      213: 4725278303647493434
+    second: MenuGame_8
+  - first:
+      213: -546846488419395049
+    second: MenuGame_9
+  - first:
+      213: -5097749567793334838
+    second: MenuGame_10
+  - first:
+      213: 5540502140750485578
+    second: MenuGame_11
+  - first:
+      213: -824288623612945634
+    second: MenuGame_12
+  - first:
+      213: 5111993762356300919
+    second: MenuGame_13
+  - first:
+      213: -515032830440011333
+    second: MenuGame_14
+  - first:
+      213: -6859683945537819421
+    second: MenuGame_15
+  - first:
+      213: -7084080861404351688
+    second: MenuGame_16
+  - first:
+      213: 2476654302422443265
+    second: MenuGame_17
+  - first:
+      213: 1145592028275405627
+    second: MenuGame_18
+  - first:
+      213: -551102959094906956
+    second: MenuGame_19
+  - first:
+      213: 6447794607808599359
+    second: MenuGame_20
+  - first:
+      213: 1566547352247426058
+    second: MenuGame_21
+  - first:
+      213: 8668311397287820034
+    second: MenuGame_22
+  - first:
+      213: -8723263809435953509
+    second: MenuGame_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: MenuGame_0
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 522
+        width: 308
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24c0a8b85732252a0800000000000000
+      internalID: -6750293903715726270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MenuGame_1
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 559
+        width: 87
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9962900baf3df02d0800000000000000
+      internalID: -3310194127445350759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MenuGame_2
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 530
+        width: 88
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a429a83e8d58d4ac0800000000000000
+      internalID: -3869289338264448438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MenuGame_3
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 559
+        width: 85
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4be257ff80cc311e0800000000000000
+      internalID: -2228213051600589132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MenuGame_4
+      rect:
+        serializedVersion: 2
+        x: 654
+        y: 550
+        width: 88
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f31a656adf6904b0800000000000000
+      internalID: -5473720888297122828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MenuGame_5
+      rect:
+        serializedVersion: 2
+        x: 769
+        y: 558
+        width: 87
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cd25538c12080440800000000000000
+      internalID: 4902170515878522308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MenuGame_6
+      rect:
+        serializedVersion: 2
+        x: 869
+        y: 520
+        width: 84
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b3b83cfc3b32fd50800000000000000
+      internalID: 6769538323006927800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MenuGame_7
+      rect:
+        serializedVersion: 2
+        x: 979
+        y: 558
+        width: 86
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13f80acc6a5dcfb20800000000000000
+      internalID: 3169643150136348465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MenuGame_8
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 520
+        width: 82
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3de4c1e49f839140800000000000000
+      internalID: 4725278303647493434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MenuGame_9
+      rect:
+        serializedVersion: 2
+        x: 1169
+        y: 558
+        width: 90
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71a971f14063968f0800000000000000
+      internalID: -546846488419395049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MenuGame_10
+      rect:
+        serializedVersion: 2
+        x: 1284
+        y: 530
+        width: 423
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac5f6c1f6c72149b0800000000000000
+      internalID: -5097749567793334838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MenuGame_11
+      rect:
+        serializedVersion: 2
+        x: 1657
+        y: 544
+        width: 162
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4859b89751d3ec40800000000000000
+      internalID: 5540502140750485578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MenuGame_12
+      rect:
+        serializedVersion: 2
+        x: 1784
+        y: 544
+        width: 134
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1b97253dd98f84f0800000000000000
+      internalID: -824288623612945634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MenuGame_13
+      rect:
+        serializedVersion: 2
+        x: 1910
+        y: 544
+        width: 115
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77c824b0e3371f640800000000000000
+      internalID: 5111993762356300919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MenuGame_14
+      rect:
+        serializedVersion: 2
+        x: 2009
+        y: 554
+        width: 118
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb985f59e5c3ad8f0800000000000000
+      internalID: -515032830440011333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MenuGame_15
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 335
+        width: 861
+        height: 172
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3eca4c2bbc18dc0a0800000000000000
+      internalID: -6859683945537819421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MenuGame_16
+      rect:
+        serializedVersion: 2
+        x: 895
+        y: 315
+        width: 395
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 833b9d75df940bd90800000000000000
+      internalID: -7084080861404351688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MenuGame_17
+      rect:
+        serializedVersion: 2
+        x: 1174
+        y: 490
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 105255757f7de5220800000000000000
+      internalID: 2476654302422443265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MenuGame_18
+      rect:
+        serializedVersion: 2
+        x: 1298
+        y: 315
+        width: 618
+        height: 190
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b33ffde41e5f5ef00800000000000000
+      internalID: 1145592028275405627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MenuGame_19
+      rect:
+        serializedVersion: 2
+        x: 1877
+        y: 335
+        width: 173
+        height: 165
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bf3b7057c61a58f0800000000000000
+      internalID: -551102959094906956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MenuGame_20
+      rect:
+        serializedVersion: 2
+        x: 2021
+        y: 321
+        width: 128
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f355c1fa80b2b7950800000000000000
+      internalID: 6447794607808599359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MenuGame_21
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 126
+        width: 172
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0c5986548e7db510800000000000000
+      internalID: 1566547352247426058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MenuGame_22
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 23
+        width: 1922
+        height: 295
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20b7fc50a470c4870800000000000000
+      internalID: 8668311397287820034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MenuGame_23
+      rect:
+        serializedVersion: 2
+        x: 2046
+        y: 78
+        width: 97
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b969c8c78cdb0f680800000000000000
+      internalID: -8723263809435953509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      MenuGame_0: -6750293903715726270
+      MenuGame_1: -3310194127445350759
+      MenuGame_10: -5097749567793334838
+      MenuGame_11: 5540502140750485578
+      MenuGame_12: -824288623612945634
+      MenuGame_13: 5111993762356300919
+      MenuGame_14: -515032830440011333
+      MenuGame_15: -6859683945537819421
+      MenuGame_16: -7084080861404351688
+      MenuGame_17: 2476654302422443265
+      MenuGame_18: 1145592028275405627
+      MenuGame_19: -551102959094906956
+      MenuGame_2: -3869289338264448438
+      MenuGame_20: 6447794607808599359
+      MenuGame_21: 1566547352247426058
+      MenuGame_22: 8668311397287820034
+      MenuGame_23: -8723263809435953509
+      MenuGame_3: -2228213051600589132
+      MenuGame_4: -5473720888297122828
+      MenuGame_5: 4902170515878522308
+      MenuGame_6: 6769538323006927800
+      MenuGame_7: 3169643150136348465
+      MenuGame_8: 4725278303647493434
+      MenuGame_9: -546846488419395049
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

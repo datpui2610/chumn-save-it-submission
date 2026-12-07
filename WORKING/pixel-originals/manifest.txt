@@ -1,0 +1,40 @@
+Assets/Art/Meteors/MeteorAssets.png|ChatGPT Image 14_34_01 9 thg 9, 2026_6|869|520|84|120|5|5
+Assets/Art/Meteors/MeteorAssets.png|ChatGPT Image 14_34_01 9 thg 9, 2026_1|352|559|87|85|11|11
+Assets/Art/Meteors/MeteorAssets.png|ChatGPT Image 14_34_01 9 thg 9, 2026_3|560|559|85|80|4|4
+Assets/Art/VFX/Impact.png|ChatGPT Image 04_01_19 28 thg 9, 2026_0|49|534|135|114|11|11
+Assets/Art/VFX/Impact.png|ChatGPT Image 04_01_19 28 thg 9, 2026_1|205|528|183|125|11|11
+Assets/Art/VFX/Impact.png|ChatGPT Image 04_01_19 28 thg 9, 2026_5|402|530|176|128|11|11
+Assets/Art/VFX/Impact.png|ChatGPT Image 04_01_19 28 thg 9, 2026_11|595|524|186|134|11|11
+Assets/Art/VFX/Impact.png|ChatGPT Image 04_01_19 28 thg 9, 2026_12|781|533|250|127|11|11
+Assets/Art/VFX/Impact.png|ChatGPT Image 04_01_19 28 thg 9, 2026_13|1036|528|176|118|11|11
+Assets/Art/VFX/Impact.png|ChatGPT Image 04_01_19 28 thg 9, 2026_2|2043|678|26|28|11|11
+Assets/Art/VFX/ImpactMeteor.png|ChatGPT Image 19_00_10 28 thg 9, 2026_0|328|577|120|120|11|11
+Assets/Art/VFX/ImpactMeteor.png|ChatGPT Image 19_00_10 28 thg 9, 2026_1|460|577|132|120|11|11
+Assets/Art/VFX/ImpactMeteor.png|ChatGPT Image 19_00_10 28 thg 9, 2026_2|608|577|132|120|11|11
+Assets/Art/VFX/ImpactMeteor.png|ChatGPT Image 19_00_10 28 thg 9, 2026_3|743|577|132|120|11|11
+Assets/Art/VFX/ImpactMeteor.png|ChatGPT Image 19_00_10 28 thg 9, 2026_4|891|577|132|120|11|11
+Assets/Art/VFX/ImpactMeteor.png|ChatGPT Image 19_00_10 28 thg 9, 2026_5|1028|577|132|120|11|11
+Assets/Art/VFX/ImpactMeteor.png|ChatGPT Image 19_00_10 28 thg 9, 2026_6|1164|577|132|120|11|11
+Assets/Art/VFX/ImpactMeteor.png|ChatGPT Image 19_00_10 28 thg 9, 2026_8|1773|535|19|11|11|11
+Assets/Art/VFX/ImpactMeteor.png|ChatGPT Image 19_00_10 28 thg 9, 2026_9|400|340|130|129|5|5
+Assets/Art/VFX/ImpactMeteor.png|ChatGPT Image 19_00_10 28 thg 9, 2026_10|532|341|128|132|5|5
+Assets/Art/VFX/ImpactMeteor.png|ChatGPT Image 19_00_10 28 thg 9, 2026_11|662|341|114|133|5|5
+Assets/Art/VFX/ImpactMeteor.png|ChatGPT Image 19_00_10 28 thg 9, 2026_12|780|341|119|133|5|5
+Assets/Art/VFX/ImpactMeteor.png|ChatGPT Image 19_00_10 28 thg 9, 2026_13|901|341|123|130|5|5
+Assets/Art/VFX/ImpactMeteor.png|ChatGPT Image 19_00_10 28 thg 9, 2026_14|1029|341|121|133|5|5
+Assets/Art/VFX/ImpactMeteor.png|ChatGPT Image 19_00_10 28 thg 9, 2026_15|1155|343|114|132|5|5
+Assets/Art/VFX/ImpactMeteor.png|ChatGPT Image 19_00_10 28 thg 9, 2026_16|1275|339|114|135|5|5
+Assets/Art/VFX/ImpactMeteor.png|ChatGPT Image 19_00_10 28 thg 9, 2026_17|1395|341|117|128|5|5
+Assets/Art/VFX/VFX_Bullet.png|VFX_Bullet_0|0|0|48|16|11|11
+Assets/Art/Player/Sprites/Player_Idle.png|Player_Idle_0|0|0|32|32|2|2
+Assets/Art/Player/Sprites/Player_Idle.png|Player_Idle_1|32|0|32|32|2|2
+Assets/Art/Player/Sprites/Player_Idle.png|Player_Idle_2|64|0|32|32|2|2
+Assets/Art/Player/Sprites/Player_Idle.png|Player_Idle_3|96|0|32|32|2|2
+Assets/Art/Player/Sprites/Run/run_0.png|run_0|0|0|348|312|16|16
+Assets/Art/Player/Sprites/Run/run_1.png|run_1|0|0|348|312|16|16
+Assets/Art/Player/Sprites/Run/run_2.png|run_2|0|0|348|312|16|16
+Assets/Art/Player/Sprites/Run/run_3.png|run_3|0|0|348|312|16|16
+Assets/Art/Player/Sprites/ChatGPT Image 17_01_59 8 thg 9, 2026.png|ChatGPT Image 17_01_59 8 thg 9, 2026_0|151|98|286|310|17|17
+Assets/Art/Player/Sprites/ChatGPT Image 17_01_59 8 thg 9, 2026.png|ChatGPT Image 17_01_59 8 thg 9, 2026_1|645|94|355|410|17|17
+Assets/Art/Player/Sprites/ChatGPT Image 17_01_59 8 thg 9, 2026.png|ChatGPT Image 17_01_59 8 thg 9, 2026_2|1127|95|418|344|17|17
+Assets/Art/Player/Sprites/ChatGPT Image 17_01_59 8 thg 9, 2026.png|ChatGPT Image 17_01_59 8 thg 9, 2026_3|1651|101|430|347|17|17
