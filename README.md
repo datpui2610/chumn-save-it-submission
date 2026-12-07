@@ -1,6 +1,7 @@
 # Chumn! Save It
 
-Game hành động 2D bắn thiên thạch theo đợt, làm bằng Unity cho môn Lập trình game cơ bản và Lập trình âm thanh.
+Game hành động 2D bắn thiên thạch theo đợt, làm bằng Unity 
+
 
 Chumn đứng trên lưng con tàu sơ tán và phải bảo vệ nó khi bay qua vành đai thiên thạch. Thiên thạch rơi theo từng đợt; đâm vào tàu sẽ làm tàu mất máu, tàu hết máu là thua.
 
